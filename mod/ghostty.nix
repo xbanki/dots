@@ -6,7 +6,7 @@
 
 {
   programs.ghostty = {
-    settings.theme = "dark:Nightfox,light:Dayfox";
+    settings.theme = "dark:Duskfox,light:Dayfox";
     enableZshIntegration = true;
     systemd.enable = true;
     enable = true;

@@ -18,6 +18,7 @@
     enable = true;
     imports = [
       ./indent-blankline.nix
+      ./colorscheme.nix
       ./diagnostics.nix
       ./treesitter.nix
       ./telescope.nix
@@ -32,8 +33,6 @@
       ./lsp.nix
     ];
 
-    # FIXME(xbanki): Temporarily use Tokyo Night as our color scheme.
-    colorschemes.tokyonight.enable = true;
     extraConfigLua = ''
       if (vim.env.NVIM_DEV_ENV or "") ~= "" then
         vim.opt.rtp:prepend(vim.fn.expand(vim.env.NVIM_DEV_ENV))
