@@ -16,6 +16,8 @@ let
 
 in
 {
+  services.darkman.scripts.hyprland-theme-switch = builtins.readFile ./theme-switch.sh;
+
   # FIXME: (xbanki) Remove `hyprlauncher` once we have our shell built.
   home.packages = with pkgs; [
     hyprlauncher
