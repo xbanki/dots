@@ -2,6 +2,13 @@
 --            Licensed under the MIT License.
 --            See LICENSE for details.
 
+-- App: Discord
+hl.window_rule({
+  match = { class = "discord" },
+  ["hyprbars:no_bar"] = true,
+  border_size = 0,
+})
+
 -- App: Zen Browser
 hl.window_rule({
   match = { class = "app.zen_browser.zen", },
@@ -42,9 +49,29 @@ hl.window_rule({
 })
 
 -- Game: RuneScape
+hl.on("window.open", function(window)
+  if window.initial_title ~= "RuneScape" then return end
+
+  local file = io.open("/proc/" .. tostring(window.pid) .. "/cmdline", "rb")
+  if not file then return end
+
+  local cmdline = file:read("*a")
+  file:close()
+
+  if not cmdline then return end
+
+  if cmdline:gsub("%z", " "):find("RuneScape.exe", 1, true) then
+    hl.dispatch(hl.dsp.window.tag({
+      tag = "+runescape-launcher",
+      window = window,
+    }))
+  end
+end)
+
 hl.window_rule({
-  match = { class = "^runescape.exe$", },
+  match = { tag = "runescape-launcher", },
   ["hyprbars:no_bar"] = true,
   border_size = 0,
-  rounding = 8,
+  center = true,
+  float = true,
 })
