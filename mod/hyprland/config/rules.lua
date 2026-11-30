@@ -17,6 +17,13 @@ hl.window_rule({
   rounding = 8,
 })
 
+-- App: Obsidian
+hl.window_rule({
+  match = { class = "md.[Oo]bsidian.[Oo]bsidian", },
+  ["hyprbars:no_bar"] = true,
+  border_size = 0,
+})
+
 -- App: Steam
 hl.window_rule({
   match = { class = "^([Ss]team)$", },
