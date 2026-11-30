@@ -77,7 +77,6 @@ with props;
         pkgs.lib.flatten [
           nixpkgs-nixvim.homeModules.nixvim
           nixpkgs-nixcord.homeModules.nixcord
-          nixpkgs-hyprland.homeManagerModules.default
           nixpkgs-nix-flatpak.homeManagerModules.nix-flatpak
           (builtins.map (m: ../../mod + "/${m}") [
             "figma-agent.nix"
