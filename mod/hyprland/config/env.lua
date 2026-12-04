@@ -8,6 +8,10 @@ hl.env("TZDIR", "/etc/zoneinfo")
 
 -- Global configuration
 hl.config({
+  decoration = {
+    rounding_power = 4.0,
+    rounding = 6,
+  },
 
   -- Disable default background in favor of our own.
   misc = {
@@ -22,11 +26,13 @@ hl.config({
     no_update_news = true,
   },
 
-  -- Enable tearing for performance reasons.
   general = {
-    extend_border_grab_area = 18,
+    extend_border_grab_area = 16,
     resize_on_border = true,
     allow_tearing = true,
+    border_size = 2,
+    gaps_out = 8,
+    gaps_in = 4,
   },
 
   -- Mouse & keyboard.
