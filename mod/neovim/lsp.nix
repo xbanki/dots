@@ -2,19 +2,40 @@
 #            Licensed under the MIT License.
 #            See LICENSE for details.
 
-{ pkgs, lib, ... }:
-
 {
+  inputs,
+  system,
+  pkgs,
+  lib,
+  ...
+}:
 
-  extraConfigLua = ''
-    vim.lsp.config("qml-language-server", {
-      cmd = { "qml-language-server" },
-      filetypes = { "qml" },
-      root_markers = { { "qmldir", "shell.qml" }, ".git" },
-    })
+let
+  hyprland = inputs.nixpkgs-hyprland.packages.${system}.hyprland;
 
-    vim.lsp.enable("qml-language-server")
-  '';
+in
+{
+  extraPackages =
+    if pkgs.stdenv.hostPlatform.isLinux then
+      [
+        inputs.nixpkgs-qml-language-server.packages.${system}.default
+      ]
+    else
+      [ ];
+
+  extraConfigLua =
+    if pkgs.stdenv.hostPlatform.isLinux then
+      ''
+        vim.lsp.config("qml-language-server", {
+          cmd = { "qml-language-server" },
+          filetypes = { "qml" },
+          root_markers = { { "qmldir", "shell.qml" }, ".git" },
+        })
+
+        vim.lsp.enable("qml-language-server")
+      ''
+    else
+      null;
 
   plugins = {
     lspconfig.enable = true;
@@ -93,12 +114,19 @@
         config.settings.Lua = {
           workspace = {
             checkThirdParty = false;
-            library = lib.nixvim.mkRaw ''
-              vim.api.nvim_get_runtime_file("lua", true)
-            '';
+            library = [
+              (if pkgs.stdenv.hostPlatform.isLinux then "${hyprland}/share/hypr/stubs" else null)
+              (lib.nixvim.mkRaw ''
+                vim.api.nvim_get_runtime_file("lua", true)
+              '')
+            ];
           };
 
-          diagnostics.globals = [ "vim" ];
+          diagnostics.globals = [
+            "vim"
+            "hl"
+          ];
+
           signatureHelp.enable = true;
           telemetry.enable = false;
           hint.enable = true;

@@ -2,21 +2,36 @@
 #            Licensed under the MIT License.
 #            See LICENSE for details.
 
-{ inputs, system, ... }:
+{
+  inputs,
+  system,
+  pkgs,
+  ...
+}:
 
+let
+  lib = with inputs; nixpkgs.lib.extend nixpkgs-nixvim.lib.overlay;
+  extraSpecialArgs = {
+    inherit
+      inputs
+      system
+      pkgs
+      lib
+      ;
+  };
+
+  modules = paths: map (path: import path extraSpecialArgs) paths;
+
+in
 {
   programs.nixvim = {
-    extraPackages = [
-      inputs.nixpkgs-qml-language-server.packages.${system}.default
-    ];
-
     nixpkgs.source = inputs.nixpkgs;
     defaultEditor = true;
     vimdiffAlias = true;
     vimAlias = true;
     viAlias = true;
     enable = true;
-    imports = [
+    imports = modules [
       ./indent-blankline.nix
       ./colorscheme.nix
       ./diagnostics.nix
