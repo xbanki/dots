@@ -6,9 +6,13 @@
 
 {
   programs.ghostty = {
-    settings.theme = "dark:Duskfox,light:Dayfox";
     enableZshIntegration = true;
     systemd.enable = true;
+    settings = {
+      bell-features = "no-audio,no-attention,no-title,no-border,no-system";
+      theme = "dark:Duskfox,light:Dayfox";
+    };
+
     enable = true;
   };
 }
