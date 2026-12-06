@@ -10,10 +10,6 @@
   ...
 }:
 
-let
-  hyprland = inputs.nixpkgs-hyprland.packages.${system}.hyprland;
-
-in
 {
   extraPackages =
     if pkgs.stdenv.hostPlatform.isLinux then
@@ -35,7 +31,7 @@ in
         vim.lsp.enable("qml-language-server")
       ''
     else
-      null;
+      "";
 
   plugins = {
     lspconfig.enable = true;
@@ -115,7 +111,13 @@ in
           workspace = {
             checkThirdParty = false;
             library = [
-              (if pkgs.stdenv.hostPlatform.isLinux then "${hyprland}/share/hypr/stubs" else null)
+              (
+                if pkgs.stdenv.hostPlatform.isLinux then
+                  "${inputs.nixpkgs-hyprland.packages.${system}.hyprland}/share/hypr/stubs"
+                else
+                  null
+              )
+
               (lib.nixvim.mkRaw ''
                 vim.api.nvim_get_runtime_file("lua", true)
               '')
