@@ -30,24 +30,17 @@ in
   xdg = {
     configFile = {
       "uwsm/env-hyprland".text = ''
-        export GDK_BACKEND                  = "wayland,x11,*"
-        export QT_QPA_PLATFORM              = "wayland;xcb"
-        export TZDIR                        = /etc/zoneinfo
-        export XDG_SESSION_DESKTOP          = "Hyprland"
-        export XDG_CURRENT_DESKTOP          = "Hyprland"
-        export ELECTRON_OZONE_PLATFORM_HINT = "wayland"
-        export XDG_SESSION_TYPE             = "wayland"
-        export OZONE_PLATFORM               = "wayland"
-        export AQ_NO_MODIFIERS              = "1"
-        export MOZ_ENABLE_WAYLAND           = "1"
+        export ELECTRON_OZONE_PLATFORM_HINT=wayland
+        export QT_QPA_PLATFORM=wayland;xcb
+        export GDK_BACKEND=wayland,x11,*
+        export OZONE_PLATFORM=wayland
+        export MOZ_ENABLE_WAYLAND=1
       '';
 
       "uwsm/env".text = ''
-        export TZDIR                        = /etc/zoneinfo
-        export __GLX_VENDOR_LIBRARY_NAME    = "nvidia"
-        export LIBVA_DRIVER_NAME            = "nvidia"
-        export WLR_NO_HARDWARE_CURSORS      = "1"
-        export WLR_DRM_NO_ATOMIC            = "1"
+        export __GLX_VENDOR_LIBRARY_NAME=nvidia
+        export LIBVA_DRIVER_NAME=nvidia
+        export TZDIR=/etc/zoneinfo
       '';
 
       "hypr/config.lua".text = with props; ''
