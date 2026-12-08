@@ -3,6 +3,7 @@
 --            See LICENSE for details.
 
 local config = require "config"
+local theme = require "theme"
 
 -- Global configuration
 hl.config({
@@ -106,4 +107,14 @@ hl.window_rule({
   match = { class = "^(gamescope)$", },
   workspace = "name:primary",
   immediate = true,
+})
+
+-- Theming.
+hl.config({
+  general = {
+    col = {
+      inactive_border = theme.decoration.borders.inactive,
+      active_border = theme.decoration.borders.active,
+    },
+  }
 })

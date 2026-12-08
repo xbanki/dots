@@ -14,6 +14,7 @@ require "env"
 require "binds"
 require "rules"
 
+require "hyprbars"
 require "borders-plus-plus"
 
 local config = require "config"
