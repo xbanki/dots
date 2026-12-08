@@ -7,7 +7,7 @@
   inputs = {
     nixpkgs-hyprland-plugins = {
       inputs.hyprland.follows = "nixpkgs-hyprland";
-      url = "github:hyprwm/hyprland-plugins";
+      url = "github:xbanki/hyprland-plugins?ref=compat";
     };
 
     nixpkgs-homebrew-core = {
@@ -37,7 +37,7 @@
 
     nixpkgs-hyprland = {
       inputs.nixpkgs.follows = "nixpkgs";
-      url = "github:hyprwm/Hyprland";
+      url = "github:hyprwm/Hyprland?ref=v0.57.2";
     };
 
     nixpkgs-nixvim = {
