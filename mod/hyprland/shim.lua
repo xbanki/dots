@@ -14,6 +14,8 @@ require "env"
 require "binds"
 require "rules"
 
+require "borders-plus-plus"
+
 local config = require "config"
 local monitors = require "monitors"
 

@@ -15,4 +15,16 @@ function M.b(...)
   return M.SUPER_KEY .. sep .. table.concat({ ... }, sep)
 end
 
+-- Searches the loaded Hyprland plugins list to check if plugin with `name` exists.
+--
+---@param  name string  Name of the plugin which to check.
+---@return      boolean
+function M.plugin_loaded(name)
+  for _, v in pairs(hl.get_loaded_plugins()) do
+    if v.name == name then return true end
+  end
+
+  return false
+end
+
 return M

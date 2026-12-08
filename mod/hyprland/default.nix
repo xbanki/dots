@@ -78,6 +78,7 @@ in
 
   wayland.windowManager.hyprland = {
     plugins = with inputs.nixpkgs-hyprland-plugins.packages.${system}; [
+      borders-plus-plus
       csgo-vulkan-fix
       hyprbars
     ];
