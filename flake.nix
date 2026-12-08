@@ -5,6 +5,11 @@
 {
   description = "Banki (xbanki) Dotfiles";
   inputs = {
+    nixpkgs-lightbridge-cursor = {
+      url = "github:xbanki/lightbridge-cursor";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     nixpkgs-hyprland-plugins = {
       inputs.hyprland.follows = "nixpkgs-hyprland";
       url = "github:xbanki/hyprland-plugins?ref=compat";

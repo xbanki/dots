@@ -805,6 +805,26 @@
         "type": "github"
       }
     },
+    "nixpkgs-lightbridge-cursor": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796770695,
+        "narHash": "sha256-eXZXKps1L3PgOJ4JP4NZhCIA+vlbQHmZvfAvLW7OCV4=",
+        "owner": "xbanki",
+        "repo": "lightbridge-cursor",
+        "rev": "3ebd9c9ece353d12ea83ee0f8472aff796adbb9a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "xbanki",
+        "repo": "lightbridge-cursor",
+        "type": "github"
+      }
+    },
     "nixpkgs-nix-darwin": {
       "inputs": {
         "nixpkgs": [
@@ -1060,6 +1080,7 @@
         "nixpkgs-homebrew-core": "nixpkgs-homebrew-core",
         "nixpkgs-hyprland": "nixpkgs-hyprland",
         "nixpkgs-hyprland-plugins": "nixpkgs-hyprland-plugins",
+        "nixpkgs-lightbridge-cursor": "nixpkgs-lightbridge-cursor",
         "nixpkgs-nix-darwin": "nixpkgs-nix-darwin",
         "nixpkgs-nix-flatpak": "nixpkgs-nix-flatpak",
         "nixpkgs-nixcord": "nixpkgs-nixcord",

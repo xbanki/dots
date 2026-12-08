@@ -78,8 +78,10 @@ with props;
           nixpkgs-nixvim.homeModules.nixvim
           nixpkgs-nixcord.homeModules.nixcord
           nixpkgs-nix-flatpak.homeManagerModules.nix-flatpak
+          nixpkgs-lightbridge-cursor.homeModules.lightbridge-cursor
           (builtins.map (m: ../../mod + "/${m}") [
             "figma-agent.nix"
+            "lightbridge.nix"
             "fastfetch.nix"
             "hyprlock.nix"
             "hypridle.nix"
