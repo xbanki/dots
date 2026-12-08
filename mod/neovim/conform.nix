@@ -6,6 +6,7 @@
 
 {
   extraPackages = with pkgs; [
+    clang-tools
     nixfmt
   ];
 
@@ -23,6 +24,7 @@
       formatters_by_ft =
         let
           javascript = prettier ++ [ "biome" ];
+          c = [ "clang_format" ];
           prettier = [
             "prettierd"
             "prettier"
@@ -57,6 +59,10 @@
           json = javascript;
           lua = [ "stylua" ];
           nix = [ "nixfmt" ];
+          objcpp = c;
+          objc = c;
+          cpp = c;
+          c = c;
         };
     };
   };

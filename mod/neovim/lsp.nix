@@ -204,6 +204,16 @@
         };
       };
 
+      clangd = {
+        enable = true;
+        config.cmd = [
+          "clangd"
+          "--clang-tidy"
+          "--background-index"
+          "--completion-style=detailed"
+        ];
+      };
+
       markdown_oxide.enable = true;
       tailwindcss.enable = true;
       pyright.enable = true;
