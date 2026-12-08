@@ -6,6 +6,8 @@
 
 {
   lightbridge-cursor = {
+    foreground = "#1C1B22";
+    background = "#F3F3F5";
     enable = true;
   };
 }
