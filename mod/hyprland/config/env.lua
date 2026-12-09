@@ -3,7 +3,7 @@
 --            See LICENSE for details.
 
 local config = require "config"
-local theme = require "theme"
+local theme  = require "theme"
 
 -- Global configuration
 hl.config({

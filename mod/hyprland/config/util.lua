@@ -15,6 +15,14 @@ function M.b(...)
   return M.SUPER_KEY .. sep .. table.concat({ ... }, sep)
 end
 
+-- Prepends a hash on a string. Intended for recovering HEX colors from hashless strings.
+--
+---@param  color string String, or color, which to prepend the hash character to.
+---@return       string
+function M.h(color)
+  return "#" .. color
+end
+
 -- Searches the loaded Hyprland plugins list to check if plugin with `name` exists.
 --
 ---@param  name string  Name of the plugin which to check.

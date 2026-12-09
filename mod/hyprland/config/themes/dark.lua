@@ -3,13 +3,14 @@
 --            See LICENSE for details.
 
 local palette = require "palette"
+local util    = require "util"
 
-local M = {}
+local M       = {}
 
-M.decoration = {
+M.decoration  = {
   borders = {
-    inactive = palette.neutral[950],
-    active   = palette.neutral[900],
+    inactive = util.h(palette.neutral[950]),
+    active   = util.h(palette.neutral[900]),
   },
 
   buttons = {
@@ -28,11 +29,11 @@ M.decoration = {
       foreground = "#79413D",
     },
 
-    inactive = palette.neutral[900],
+    inactive = util.h(palette.neutral[900]),
   },
 
-  foreground = palette.neutral[300],
-  background = palette.neutral[950],
+  foreground = util.h(palette.neutral[300]),
+  background = util.h(palette.neutral[950]),
 }
 
 return M

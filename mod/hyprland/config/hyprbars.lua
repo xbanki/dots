@@ -1,5 +1,5 @@
 local theme = require "theme"
-local util = require "util"
+local util  = require "util"
 
 if util.plugin_loaded("hyprbars") then
   hl.config({
