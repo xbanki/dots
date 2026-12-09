@@ -6,6 +6,7 @@
 
 {
   # FIXME(xbanki): Temporarily use off-the-shelf theme as I develop my own.
+  colorscheme = null;
   colorschemes.nightfox.enable = true;
   extraConfigLua = ''
     local function set_colorscheme()
@@ -17,8 +18,8 @@
     end
 
     vim.api.nvim_create_autocmd("OptionSet", {
-      callback = set_colorscheme,
       pattern = "background",
+      callback = set_colorscheme,
     })
 
     set_colorscheme()
