@@ -41,6 +41,11 @@ nixpkgs.lib.nixosSystem {
           allowUnfree = true;
         };
 
+        nix.settings.experimental-features = [
+          "nix-command"
+          "flakes"
+        ];
+
         environment.sessionVariables = rec {
           GTK_IM_MODULE = INPUT_METHOD;
           QT_IM_MODULE = INPUT_METHOD;

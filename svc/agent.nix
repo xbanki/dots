@@ -4,6 +4,7 @@
 
 {
   version,
+  config,
   props,
   pkgs,
   ...
@@ -11,14 +12,24 @@
 
 with props;
 let
+  hosts = builtins.concatStringsSep "" (
+    builtins.concatMap (h: builtins.map (n: "${n} ${h.publicKey}\n") h.hostNames) ssh.known_hosts
+  );
+
   command = "/run/wrappers/bin/sudo -u ${agent.name} -H";
   key = "${home}/.ssh/id_${agent.name}_ed25519";
   environment = "/etc/opencode-agent.env";
   home = "/var/lib/${agent.name}";
   port = "4096";
-  hosts = builtins.concatStringsSep "" (
-    builtins.concatMap (h: builtins.map (n: "${n} ${h.publicKey}\n") h.hostNames) ssh.known_hosts
-  );
+
+  packages = with pkgs; [
+    claude-code
+    openssh
+    ripgrep
+    curl
+    git
+    gh
+  ];
 
 in
 with pkgs;
@@ -112,6 +123,7 @@ with pkgs;
       stateVersion = version;
       username = agent.name;
       homeDirectory = home;
+      inherit packages;
     };
 
     programs.git = {
@@ -183,11 +195,8 @@ with pkgs;
       [ -e "${key}" ] || ssh-keygen -q -t ed25519 -N "" -C "${agent.name}" -f "${key}"
     '';
 
-    path = [
-      openssh
-      ripgrep
-      git
-      gh
+    path = packages ++ [
+      config.nix.package
     ];
 
     serviceConfig = {
