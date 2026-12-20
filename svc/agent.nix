@@ -29,6 +29,7 @@ let
     curl
     git
     gh
+    jq
   ];
 
 in
