@@ -86,6 +86,7 @@ with props;
             "hyprlock.nix"
             "hypridle.nix"
             "obsidian.nix"
+            "opencode.nix"
             "darkman.nix"
             "discord.nix"
             "flatpak.nix"

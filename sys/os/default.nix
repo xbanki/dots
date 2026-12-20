@@ -74,6 +74,7 @@ nixpkgs.lib.nixosSystem {
         "flatpak.nix"
         "geoclue.nix"
         "greetd.nix"
+        "agent.nix"
         "gpg.nix"
       ])
     ];
