@@ -73,6 +73,7 @@ nixpkgs.lib.nixosSystem {
         "pipewire.nix"
         "flatpak.nix"
         "geoclue.nix"
+        "keyring.nix"
         "greetd.nix"
         "agent.nix"
         "gpg.nix"

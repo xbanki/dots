@@ -20,9 +20,8 @@ if stdenv.hostPlatform.isDarwin then
 else
   {
     programs.gnupg.agent = {
-      pinentryPackage = pinentry-tty;
+      pinentryPackage = pinentry-gnome3;
       enableBrowserSocket = true;
-      enableSSHSupport = true;
       enable = true;
     };
   }
