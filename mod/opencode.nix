@@ -9,6 +9,9 @@
   programs.opencode = {
     enable = true;
     package = pkgs.opencode-desktop;
+    agents = ../cfg/opencode/agents;
+    skills = ../cfg/opencode/skills;
+    context = ../cfg/opencode/AGENTS.md;
     settings = {
       "$schema" = "https://opencode.ai/config.json";
       websearch.provider = "claude-agent";
