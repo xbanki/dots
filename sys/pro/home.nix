@@ -52,6 +52,7 @@ rec {
         nixpkgs-nixvim.homeModules.nixvim
         (builtins.map (m: ../../mod + "/${m}") [
           "fastfetch.nix"
+          "ghostty.nix"
           "direnv.nix"
           "oh-my-posh"
           "git.nix"
