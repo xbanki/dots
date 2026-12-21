@@ -10,7 +10,7 @@
       enableZshIntegration = true;
       settings = {
         bell-features = "no-audio,no-attention,no-title,no-border,no-system";
-        theme = "Dayfox";
+        theme = "dark:Rose Pine Moon,light:Rose Pine Dawn";
       };
 
       package = null;
