@@ -155,9 +155,12 @@ with pkgs;
     };
 
     programs.opencode = {
-      enable = true;
-      package = null;
       settings."$schema" = "https://opencode.ai/config.json";
+      context = ../cfg/opencode/AGENTS.md;
+      agents = ../cfg/opencode/agents;
+      skills = ../cfg/opencode/skills;
+      package = null;
+      enable = true;
     };
   };
 
