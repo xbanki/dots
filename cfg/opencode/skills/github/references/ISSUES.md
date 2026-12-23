@@ -14,15 +14,15 @@ Agents are not permitted to authorize work outlined within an issue. Authorizati
    Issues authored by agents are subject to human review. Only explicit human authorization permits work to commence, and authorization applies exclusively to the scope and approach in the approved plan.
 
 4. **Issues must be focused.**
-   Issues must include the scope of work, and where useful, explicitly identify excluded work or non-goals. Related issues, decisions, and pull requests should be referenced where relevant, while each issue remains independently and understandable.
+   Issues must include the scope of work, and where useful, explicitly identify excluded work or non-goals. Related issues, decisions, and pull requests should be referenced where relevant, while each issue remains independently understandable.
 
 # Usage
 
-Issues are meant to be a deliberate mechanism for tracking and collaboration on work. Not every observation, idea, conversation, or piece of work constitutes creating an issue.
+Issues are meant to be a deliberate mechanism for tracking and collaboration on work. Not every observation, idea, conversation, or piece of work needs its own issue.
 
 - Avoid opening duplicate issues, by first checking existing issues and related discussions. If your subject is already being addressed, contribute to the existing item instead.
 
-- Not everything needs to be an issue. Use discussions and pull requests when they are appropriate, in accordance to each respective reference guide. Consider writing documentation for knowledge that should be durable and accessible.
+- Not everything needs to be an issue. Use discussions and pull requests when they are appropriate, in accordance with each respective reference guide. Consider writing documentation for knowledge that should be durable and accessible.
 
 - Open issues when proposing a new task, reporting a bug, requesting a new feature, suggesting improvements, or identifying one or more items of work that require follow-up.
 
@@ -32,19 +32,17 @@ Issues are meant to be a deliberate mechanism for tracking and collaboration on 
 
 1. Read through the existing issues, pull requests, discussions, documentation, and implementation to understand the repository and the task.
 
-2. Determine whether your issue outlines duplicating or overlaps existing work. If it does, stop and notify a human, providing references to existing work.
+2. Define the problem, motivation, proposed changes, expected outcome, and overall scope. Identify technical considerations, constraints, risks, dependencies, and alternatives. Include supporting evidence or references for claims where applicable.
 
-3. Define the problem, motivation, proposed changes, expected outcome, and overall scope. Identify technical considerations, constraints, risks, dependencies, and alternatives. Include supporting evidence or references for claims where applicable.
+3. Submit an issue presenting your proposal and its action plan in a clear, structured, and human-reviewable manner.
 
-4. Submit an issue presenting your proposal and its action plan in a clear, structured, and human-reviewable manner.
+4. Apply any existing labels that are relevant and appropriate for the issue, without adding, removing, or editing existing label definitions.
 
-5. Apply any existing labels that are relevant and appropriate for the issue, without adding, removing, or editing existing label definitions.
+5. Await human review. Do not begin substantive implementation or development while your issue is being reviewed. Address any concerns or comments made by the reviewer, by revising the proposal and documenting the changes in an issue comment.
 
-6. Await human review. Do not begin substantive implementation or development while your issue is being reviewed. Address any concerns or comments made by the reviewer, by revising the proposal and documenting the changes in an issue comment.
+6. Once you have received explicit authorization from the human reviewer, proceed with implementing the proposed work. If the reviewer rejects your proposal or closes your issue, stop and do not proceed.
 
-7. Once you have received explicit authorization from the human reviewer, proceed with implementing the proposed work. If the reviewer rejects your proposal or closes your issue, stop and do not proceed.
-
-8. Submit the completed work through a pull request, using the workflow defined in the pull requests reference document. In the PR, reference the issue you opened.
+7. Submit the completed work through a pull request, using the workflow defined in the pull requests reference document. In the PR, reference the issue you opened.
 
 Agents must not independently expand the scope of their assignment by opening new issues for every observation, improvement opportunity, or problem encountered during development or review.
 
