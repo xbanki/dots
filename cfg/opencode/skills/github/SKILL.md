@@ -2,6 +2,7 @@
 description: |-
   How to plan, report, and hand over work on GitHub using the gh CLI.
   Load before creating or changing any issue, pull request, review, label or disussion, before starting an issue, or before picking work back up.
+
 name: GitHub Workflow
 ---
 GitHub is the central platform for collaboration, project management, and accountability record for all repository-related work.
@@ -66,3 +67,4 @@ Reference documents supplement this skill, and must remain consistent with its p
 | Subject       | File Path                     | Description                                                                                       |
 | ------------- | ----------------------------- | ------------------------------------------------------------------------------------------------- |
 | Labels        | `references/LABELS.md`        | Describes acceptable use of labels, label meaning and workflow implications.                      |
+| Issues        | `references/ISSUES.md`        | Documents workflows when creating or updating issues, and the expected structure format.          |
