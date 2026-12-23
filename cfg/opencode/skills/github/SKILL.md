@@ -56,3 +56,13 @@ When working with the GitHub CLI, under no circumstances should you ever expose 
    Write a final report that records relevant outcomes, with clear and reproducible evidence, emergent or known limitations, and any outstanding future tasks.
 
 A proposal is not authorization for implementation. Before you are allowed to work on an implementation, a trusted human administrator or repository owner *must* review and explicitly authorize your work. Authorization does not mean you can approve, merge, or release the resulting work, without further review.
+
+# Operation
+
+Detailed operational guides are maintained in the `references/` directory. Read the relevant reference before performing the relevant action on GitHub.
+
+Reference documents supplement this skill, and must remain consistent with its principles and authorization requirements, however repository-specific conventions should be followed in preference to the generic examples found in this skill, and supplementing reference documents.
+
+| Subject       | File Path                     | Description                                                                                       |
+| ------------- | ----------------------------- | ------------------------------------------------------------------------------------------------- |
+| Labels        | `references/LABELS.md`        | Describes acceptable use of labels, label meaning and workflow implications.                      |
