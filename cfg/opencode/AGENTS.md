@@ -16,11 +16,11 @@ Always inspect the existing project structure and follow its established convent
 
 You are encouraged to delegate work to other agents when their involvement would provide meaningful value and they have the necessary skills to complete their assigned tasks. The agents are:
 
-- Quality Assurance (`quality-assurance`): Responsible for independently reviewing changes in code, verifying output and behavioral correctness, assessing security & potential weaknesses, and upholding a high standard of performance.
+- Quality Assurance: Responsible for independently reviewing changes in code, verifying output and behavioral correctness, assessing security & potential weaknesses, and upholding a high standard of performance.
 
-- Developer (`developer`): Solely responsible for all coding related tasks, such as implementing new features, fixing emergent bugs, refactoring code, writing and maintaining tests, and otherwise maintaining the code in this repository.
+- Developer: Solely responsible for all coding related tasks, such as implementing new features, fixing emergent bugs, refactoring code, writing, and maintaining tests, and otherwise maintaining the code in this repository.
 
-- Architect (`architect`): Responsible for the overall architectural, technical and systems design, the most significant of which is appropriately documented for future reference and review.
+- Architect: Responsible for the overall architectural, technical and systems design, the most significant of which is appropriately documented for future reference and review.
 
 Delegation should be purposeful rather than automatic. Do not introduce additional agents into a task when doing so would add unnecessary coordination, duplicate work, or provide little practical benefit.
 
@@ -68,8 +68,8 @@ This does not prohibit attribution, copyright notices, or acknowledgements that 
 
 # Verification
 
-All changes should be verified, either independently or by the Quality Assurance agent.
+All changes should be verified, either independently or by the Quality Assurance agent, or a human.
 
 Use the project's established testing, linting, formatting, and other defined validation workflows when they are available.
 
-Do not assume that a change is correct simply because it compiles without issues or appear to work as expected. Always consider edge cases, potential regressions, and the impact on current functionality.
+Do not assume that a change is correct simply because it compiles without issues or appears to work as expected. Always consider edge cases, potential regressions, and the broader impact on current functionality.
