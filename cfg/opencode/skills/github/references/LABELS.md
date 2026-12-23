@@ -31,7 +31,6 @@ Remove each label when the corresponding requirement has been fulfilled.
 | Type           | Use                                                                       |
 | -------------- | ------------------------------------------------------------------------- |
 | `needs/review` | Indicates that the issue, discussion, or pull request needs human review. |
-|                |                                                                           |
 
 ## Packaging
 
