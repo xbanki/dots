@@ -28,15 +28,14 @@ Identifies an outstanding requirement for an issue or change, that is required b
 
 Remove each label when the corresponding requirement has been fulfilled.
 
-| Type           | Use                                                                 |
-| -------------- | ------------------------------------------------------------------- |
-| `needs/review` | Indicates that the issue, discussion, or pull request human review. |
+| Type           | Use                                                                       |
+| -------------- | ------------------------------------------------------------------------- |
+| `needs/review` | Indicates that the issue, discussion, or pull request needs human review. |
+|                |                                                                           |
 
 ## Packaging
 
 Identifies a package manager or distribution channel affected by an issue or change.
-
-Apply these labels when the problem or change concerns a particular packaging or distribution channel. Multiple labels may apply.
 
 Apply these labels when the problem or change concerns a particular packaging or distribution channel. Multiple labels may apply.
 
@@ -63,6 +62,7 @@ It should be noted however, that upon automated test failure, `qa/failed` should
 | `qa/rejected` | Indicates that the changes made in this issue or pull request have been rejected, either by the QA agent, or a human. |
 | `qa/failed`   | Indicates that either the automated or manual QA checks have not passed, and changes need to be made.                 |
 | `qa/passed`   | Indicates that both manual and automated QA checks have passed.                                                       |
+
 # Usage
 
 When working in a pull request, issue, or discussion:
@@ -77,4 +77,4 @@ When working in a pull request, issue, or discussion:
 
 Do not apply every potentially relevant label by default. Prefer a smaller set of labels that make it easier to understand the item you are creating.
 
-If there is any missing labels, or ambiguous labels, report them to a human.
+If there are any missing labels, or labels are ambiguous, either report them to a human or request clarification.
