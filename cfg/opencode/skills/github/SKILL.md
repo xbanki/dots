@@ -9,7 +9,7 @@ GitHub is the central platform for collaboration, project management, and accoun
 
 This skill establishes the standards and expectations when interacting with GitHub, and the repositories available to agents.
 
-It defines how context is gathered, how new work is proposed and documented, how changes are submitted and reviewed, and how human authorization governs all repository related operations.
+It defines how context is gathered, how new work is proposed and documented, how changes are submitted and reviewed, and how explicit human authorization governs all repository related operations.
 
 # Principles
 
@@ -36,7 +36,7 @@ Agents must interact with GitHub using the official GitHub CLI `gh`.
 
 This document does not outline how to use the `gh` CLI. Its usage and command conventions are covered by general agent instructions, not this skill.
 
-When working with the GitHub CLI, under no circumstances should you ever expose secrets, access tokens, credentials, or other sensitive information in commands, logs, issues, discussions, pull requests, or reports.
+When working with the GitHub CLI, under no circumstances should you ever expose secrets, access tokens, credentials, or other sensitive information in commands, logs, issues, pull requests, or reports.
 
 1. **Gather context.**
    Identify the correct repository and inspect its documentation, instructions, code, and any relevant GitHub activity.
@@ -45,7 +45,7 @@ When working with the GitHub CLI, under no circumstances should you ever expose 
    Check issues, pull requests, or discussions articles for related work. Do not independently expand the task, or introduce additional work without prior approval or discussion.
 
 3. **Develop a design document.**
-   Create a clear, reviewable design or action plan by recording it in the appropriate GitHub issue or discussion, that documents the proposed approach, scope, and outcome.
+   Create a clear, reviewable design or action plan by recording it in the appropriate GitHub issue, that documents the proposed approach, scope, and outcome.
 
 4. **Obtain plan approval.**
    When ready, ask for a repository administrator or owner to review your plan before beginning substantive implementation.
@@ -58,13 +58,16 @@ When working with the GitHub CLI, under no circumstances should you ever expose 
 
 A proposal is not authorization for implementation. Before you are allowed to work on an implementation, a trusted human administrator or repository owner *must* review and explicitly authorize your work. Authorization does not mean you can approve, merge, or release the resulting work, without further review.
 
-# Operation
+# Usage
 
-Detailed operational guides are maintained in the `references/` directory. Read the relevant reference before performing the relevant action on GitHub.
+Detailed usage guides are maintained in the `references/` directory. Read the relevant reference before performing the matching action on GitHub.
 
 Reference documents supplement this skill, and must remain consistent with its principles and authorization requirements, however repository-specific conventions should be followed in preference to the generic examples found in this skill, and supplementing reference documents.
 
-| Subject       | File Path                     | Description                                                                                       |
-| ------------- | ----------------------------- | ------------------------------------------------------------------------------------------------- |
-| Labels        | `references/LABELS.md`        | Describes acceptable use of labels, label meaning and workflow implications.                      |
-| Issues        | `references/ISSUES.md`        | Documents workflows when creating or updating issues, and the expected structure format.          |
+Any action, operation, or capability not explicitly documented in the applicable usage reference files MUST be considered unauthorized. Agents must not assume absence of documentation constitutes permission, and MUST NOT perform such actions, unless they have been first obtained explicit, affirmative consent, or direct instructions from a human in relation to GitHub activities, actions, and workflows.
+
+| Subject       | File Path                     | Description                                                                                  |
+| ------------- | ----------------------------- | -------------------------------------------------------------------------------------------- |
+| Pull Requests | `references/PULL-REQUESTS.md` | Outlines the expected pull request format, submission workflow, review, and merge workflows. |
+| Labels        | `references/LABELS.md`        | Describes acceptable use of labels, label meaning and workflow implications.                 |
+| Issues        | `references/ISSUES.md`        | Documents workflows when creating or updating issues, and the expected structure format.     |
