@@ -44,7 +44,7 @@ Before submitting a pull request, agents must ensure the following:
 
 - Claims about successful tests or checks have been verified before being included.
 
-- Associated issues and pull requests, and other relevant resources are clearly referenced.
+- Associated issues, pull requests, and other relevant resources are clearly referenced.
 
 - Relevant existing labels have been applied, following the labels reference guide.
 

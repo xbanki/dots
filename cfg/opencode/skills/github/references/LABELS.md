@@ -26,7 +26,7 @@ Apply platform labels when the described behavior is exhibited on the platform. 
 
 Identifies an outstanding requirement for an issue or change, that is required before the work may be completed. Multiple needs labels may be applied simultaneously.
 
-Remove each label when the corresponding requirement has been fulfilled
+Remove each label when the corresponding requirement has been fulfilled.
 
 | Type           | Use                                                          |
 | -------------- | ------------------------------------------------------------ |
@@ -64,7 +64,7 @@ It should be noted however, that upon automated test failure, `qa/failed` should
 
 # Usage
 
-When working in a issue or pull request:
+When working in an issue or pull request:
 
 1. Inspect the existing repository labels.
 

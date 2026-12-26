@@ -20,7 +20,7 @@ Agents are not permitted to authorize work outlined within an issue. Authorizati
 
 Issues are meant to be a deliberate mechanism for tracking and collaboration on work. Not every observation, idea, conversation, or piece of work needs its own issue.
 
-- Avoid opening duplicate issues, by first checking existing if your issue already exists. If your subject is already being addressed, contribute to the existing item instead.
+- Avoid opening duplicate issues, by first checking if your issue already exists. If your subject is already being addressed, contribute to the existing item instead.
 
 - Not everything needs to be an issue. Consider writing documentation for knowledge that should be durable and accessible.
 
