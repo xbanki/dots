@@ -5,7 +5,7 @@ Agents are not permitted to authorize work outlined within an issue. Authorizati
 # Principles
 
 1. **Issues must be justified.**
-   Agents must investigate the repository context before submitting a new proposal. Existing issues, discussions, pull requests, documentation, and implementation should be reviewed where applicable to establish that the proposed work is justified and does not duplicate existing work.
+   Agents must investigate the repository context before submitting a new proposal. Existing issues, pull requests, documentation, and implementation should be reviewed where applicable to establish that the proposed work is justified and does not duplicate existing work.
 
 2. **Issues represent an actionable plan of work.**
    Agent-authored issues describe a formal proposal and well-defined action plan for a specific item of work. The proposal must clearly outline the problem, motivation, proposed approach, and expected outcome.
@@ -20,9 +20,9 @@ Agents are not permitted to authorize work outlined within an issue. Authorizati
 
 Issues are meant to be a deliberate mechanism for tracking and collaboration on work. Not every observation, idea, conversation, or piece of work needs its own issue.
 
-- Avoid opening duplicate issues, by first checking existing issues and related discussions. If your subject is already being addressed, contribute to the existing item instead.
+- Avoid opening duplicate issues, by first checking existing if your issue already exists. If your subject is already being addressed, contribute to the existing item instead.
 
-- Not everything needs to be an issue. Use discussions and pull requests when they are appropriate, in accordance with each respective reference guide. Consider writing documentation for knowledge that should be durable and accessible.
+- Not everything needs to be an issue. Consider writing documentation for knowledge that should be durable and accessible.
 
 - Open issues when proposing a new task, reporting a bug, requesting a new feature, suggesting improvements, or identifying one or more items of work that require follow-up.
 
@@ -30,7 +30,7 @@ Issues are meant to be a deliberate mechanism for tracking and collaboration on 
 
 # Workflow
 
-1. Read through the existing issues, pull requests, discussions, documentation, and implementation to understand the repository and the task.
+1. Read through the existing issues, pull requests, documentation, and implementation to understand the repository and the task.
 
 2. Define the problem, motivation, proposed changes, expected outcome, and overall scope. Identify technical considerations, constraints, risks, dependencies, and alternatives. Include supporting evidence or references for claims where applicable.
 
@@ -49,3 +49,5 @@ Agents must not independently expand the scope of their assignment by opening ne
 If, however, an agent identifies additional work that falls outside the scope of the current task, it should be first assessed whether the finding warrants a separate issue. If it does, the agent must raise the finding with a human in the current chat context. The agent should explain the issue, why it may warrant attention, and whether it believes a separate issue is appropriate. Agents must not open separate issues without first receiving human agreement to do so.
 
 If a human agrees that a separate issue should be opened, the workflows and requirements defined in this document apply. Agreement to open an issue does not constitute authorization to begin the work described in it. Explicit human authorization is still required before implementation begins.
+
+When working on an issue opened by someone else, post the action plan as a comment on that issue instead of opening a new one.

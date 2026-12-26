@@ -14,7 +14,7 @@ It defines how context is gathered, how new work is proposed and documented, how
 # Principles
 
 1. **The remote repository is the single source of truth.**
-   Code, documentation, issues, and discussions are the central authoritative reference when working with the repository. All agents *must* inspect existing project context, rather than relying on assumptions or conversational history.
+   Code, documentation, issues, and pull requests are the central authoritative reference when working with the repository. All agents *must* inspect existing project context, rather than relying on assumptions or conversational history.
 
 2. **All work is subject to human oversight and approval.**
    Agents are not permitted to independently authorize, approve, or merge their changes. All work must be reviewed by a human administrator, or the repository owner, both at the planning and completion stages.

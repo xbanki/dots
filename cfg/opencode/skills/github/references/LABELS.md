@@ -1,6 +1,6 @@
 Labels provide a semantic and consistent way to categorize, filter, and understand repository issues, pull requests, and discussions.
 
-The labeling system is maintained by the repository administrators and owners. Under any circumstance, agents must never create, modify, or delete label definitions. They may apply and remove existing labels on repository items according to the guidelines in this document.
+The labeling system is maintained by the repository administrators and owners. Under no circumstances may agents create, modify, or delete label definitions. They may apply and remove existing labels on repository items according to the guidelines in this document.
 
 This document defines the general label taxonomy and its intended semantics, but provides no guarantees that all labeling systems are consistent across all repositories.
 
@@ -26,11 +26,11 @@ Apply platform labels when the described behavior is exhibited on the platform. 
 
 Identifies an outstanding requirement for an issue or change, that is required before the work may be completed. Multiple needs labels may be applied simultaneously.
 
-Remove each label when the corresponding requirement has been fulfilled.
+Remove each label when the corresponding requirement has been fulfilled
 
-| Type           | Use                                                                       |
-| -------------- | ------------------------------------------------------------------------- |
-| `needs/review` | Indicates that the issue, discussion, or pull request needs human review. |
+| Type           | Use                                                          |
+| -------------- | ------------------------------------------------------------ |
+| `needs/review` | Indicates that the issue or pull request needs human review. |
 
 ## Packaging
 
@@ -44,15 +44,15 @@ Records actual human review status.
 
 Agents are not allowed to infer, assign, or remove them on behalf of a reviewer. These are manually assigned and removed by humans.
 
-| Type              | Use                                                                                                                                                      |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `review/approved` | Indicates the contents of this issue, discussion, or pull request have been approved by a human.                                                         |
-| `review/rejected` | Indicates the contents of this issue, discussion, or pull request have been rejected. Agents must therefore stop, and start working on a different task. |
-| `review/changes`  | Indicates the contents of this issue, discussion, or pull request needs changes. The necessary changes are typically documented as a comment.            |
+| Type              | Use                                                                                                                                         |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `review/approved` | Indicates the contents of this issue or pull request have been approved by a human.                                                         |
+| `review/rejected` | Indicates the contents of this issue or pull request have been rejected. Agents must therefore stop, and start working on a different task. |
+| `review/changes`  | Indicates the contents of this issue or pull request need changes. The necessary changes are typically documented as a comment.             |
 
 ## Quality Assurance
 
-Identifies the outcome of quality assurance activities, which are either agent or automation initiated.
+Identifies the outcome of quality assurance activities, which are either agent or automation initiated. Agents must not apply QA labels to their own work. QA labels are applied by the Quality Assurance agent, automation, or a human.
 
 It should be noted however, that upon automated test failure, `qa/failed` should be used instead of `qa/rejected`.
 
@@ -64,15 +64,15 @@ It should be noted however, that upon automated test failure, `qa/failed` should
 
 # Usage
 
-When working in a pull request, issue, or discussion:
+When working in a issue or pull request:
 
 1. Inspect the existing repository labels.
 
-2. Using good judgement, determine which existing labels accurately describe aspects of the pull request, issue, or discussion.
+2. Using good judgement, determine which existing labels accurately describe aspects of the issue or pull request.
 
-3. Apply the labels you think semantically fit your pull request, issue, or discussion.
+3. Apply the labels you think semantically fit your issue or pull request.
 
-4. Remove labels that are demonstrably outdated, but only whose removal does not alter or erase human decision.
+4. Remove labels that are demonstrably outdated, but only when removing them does not alter or erase a human decision.
 
 Do not apply every potentially relevant label by default. Prefer a smaller set of labels that make it easier to understand the item you are creating.
 
