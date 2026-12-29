@@ -55,8 +55,7 @@ Agents must never add authorship or attribution trailers, such as `Co-Authored-B
 
 Agents must create a dedicated working branch after receiving explicit human authorization to begin work on an associated issue or pull request. Before creating a branch, agents must identify the repository's main branch and ensure it is up to date with its remote counterpart. If the main branch or its current state is ambiguous, agents must seek clarification from a human.
 
-Before creating a new branch, agents must inspect existing local and remote branches to determine whether an appropriate branch already exists for the assigned work. Agents must not overwrite, repurpo
-se, or interfere with branches containing unrelated work. Agents must never commit directly to the repository's main branch.
+Before creating a new branch, agents must inspect existing local and remote branches to determine whether an appropriate branch already exists for the assigned work. Agents must not overwrite, repurpose, or interfere with branches containing unrelated work. Agents must never commit directly to the repository's main branch.
 
 Agents may create stacked branches only when absolutely necessary to continue authorized work that depends on unfinished changes in another branch.
 
