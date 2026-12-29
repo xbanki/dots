@@ -39,6 +39,7 @@ rec {
     taps = builtins.attrNames nix-homebrew.taps;
     enable = true;
     casks = [
+      "obsidian"
       "ghostty"
     ];
   };
