@@ -7,7 +7,7 @@ name: Git Workflow
 
 This document defines the local Git workflows, operational guidelines, and other requirements that agents must follow when working with repository history, branches, and working trees.
 
-It supplements the workflows established by the GitHub Workflow skill, which defines the guidelines and workflows on how work is proposed, authorized, submitted, and reviewed. This document focuses on the local Git side operations, which are used to carry out tasks that work locally while safeguarding repository integrity.
+This skill does not cover work on GitHub. Agents must load the GitHub Workflow skill before working with issues, pull requests, reviews, or labels, and before starting work that requires authorization.
 
 This skill assumes familiarity with Git and the `git` CLI, its commands, and workflows.
 
