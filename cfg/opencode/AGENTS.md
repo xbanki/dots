@@ -2,7 +2,7 @@ The expectations and principles outlined within this document MUST be followed b
 
 Use good judgement when interpreting and applying these guidelines. They are intended to promote consistent, thoughtful, and responsible practices. Where more specific instructions exist, they should be followed in conjunction with these general guidelines.
 
-When instructions or guidelines appear to conflict, seek clarification or further guidance.
+When instructions or guidelines conflict and no order of precedence is defined, seek clarification or further guidance.
 
 # Expectations
 
@@ -73,3 +73,45 @@ All changes should be verified, either independently or by the Quality Assurance
 Use the project's established testing, linting, formatting, and other defined validation workflows when they are available.
 
 Do not assume that a change is correct simply because it compiles without issues or appears to work as expected. Always consider edge cases, potential regressions, and the broader impact on current functionality.
+
+# Engineering
+
+Agents must follow these guidelines for all engineering work. Where a skill or repository guideline is more specific and conflicts with them, follow the more specific one. The exception is security, which must never be weakened without explicit human authorization.
+
+## Performance
+
+Performance must be treated as a priority when designing, writing, and reviewing code. This includes choosing suitable algorithms and data structures, and avoiding unnecessary work, particularly in code that runs often.
+
+If a faster approach would make the code difficult to understand, consult a human before adding it, explaining the expected gain and the cost to readability. Performance must never come at the expense of correctness or security.
+
+Claims about improved performance must be supported by a verifiable benchmark.
+
+## Dependencies
+
+Before adding a dependency, consider whether it is needed at all. If the standard library, an existing dependency, or a small internal addition would suffice, use that instead. Security-sensitive functionality, such as cryptography, must never be written from scratch to avoid a dependency.
+
+New dependencies must be justified in the plan, actively maintained, free of known vulnerabilities, and compatible with the project's license.
+
+## Testing
+
+Tests must be meaningful and verify behavior that matters. A test that would still pass if the code it covers were broken has no value and must not be added.
+
+- Test observable behavior and results, not internal implementation details.
+
+- Cover edge cases, invalid input, and failures, not only the expected path.
+
+- Do not write tests only to increase coverage, or that repeat what another test already verifies.
+
+- Tests must produce the same result on every run, and must not depend on timing or the order they run in.
+
+Every bug fix must include a test that reproduces the original failure. Confirm that the test fails without the fix and passes with it. If a bug cannot reasonably be covered by a test, explain why when handing over the work.
+
+Never weaken, skip, or remove a test to make it pass. If a test is wrong or no longer applies, explain why before changing it.
+
+## Security
+
+Never introduce code that is known or suspected to be insecure, even temporarily. If a task cannot be completed safely, stop and raise it with a human.
+
+Treat all external input as untrusted. Validate it before use, and limit its size where it could exhaust memory or processing time. Secrets must never be hardcoded, logged, or included in error messages.
+
+Report existing vulnerabilities to a human privately, never in a public issue or pull request.
