@@ -37,7 +37,7 @@ Before committing, agents must review the staged changes and confirm they contai
 
 Commits authored by agents should be self-contained and reviewable in isolation, with the changes included being focused and cohesive, representing a logical, incremental step towards implementing a larger feature.
 
-When introducing new automated tests alongside feature implementation, agents should place them in a separate, logically cohesive commit that follows immediately after the final feature commit, allowing reviewers to consider the feature changes and test coverage independently.
+When introducing new automated tests alongside feature implementation, agents should place them in a separate, logically cohesive commit that follows immediately after the final feature commit, allowing reviewers to consider the feature changes and test coverage independently. A test for a bug fix belongs in the same commit as the fix.
 
 Agents are permitted to submit commits containing intermediate work, so long as each commit leaves the repository in a buildable state that passes all defined checks without introducing any known regressions.
 
