@@ -156,6 +156,7 @@ with pkgs;
 
     programs.opencode = {
       settings."$schema" = "https://opencode.ai/config.json";
+      commands = ../cfg/opencode/commands;
       context = ../cfg/opencode/AGENTS.md;
       agents = ../cfg/opencode/agents;
       skills = ../cfg/opencode/skills;
