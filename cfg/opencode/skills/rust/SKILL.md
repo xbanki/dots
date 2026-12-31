@@ -1,8 +1,8 @@
 ---
+name: Rust Development
 description: |-
   How to write, structure, test, and verify Rust code.
-  Load before writing, changing, or reviewing Rust code, or before changing Cargo dependencies.
-name: Rust Development
+  Load before designing, writing, changing, or reviewing Rust code, or before changing Cargo dependencies.
 ---
 This document defines the standards and expectations that agents must follow when writing, changing, or reviewing Rust code.
 
