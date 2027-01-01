@@ -47,6 +47,7 @@ with props;
     sessionVariables.XKB_DEFAULT_LAYOUT = os.keyboard.layout;
   };
 
+  environment.etc."timezone".text = pkgs.lib.mkDefault os.timezone;
   time.timeZone = pkgs.lib.mkDefault os.timezone;
   i18n.defaultLocale = os.locale;
   console.useXkbConfig = true;
